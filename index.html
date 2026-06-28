@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conciencia Global - Calentamiento Global</title>
+    <!-- Enlace a los estilos CSS actualizados -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Librería externa Canvas-Confetti cargada de manera segura (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Menú de Navegación -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">EcoAlerta</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#causas">Causas</a></li>
+                <li><a href="#consecuencias">Consecuencias</a></li>
+                <li><a href="#galeria">Galería</a></li>
+            </ul>
+            <!-- Botón interactivo para cambiar el tema -->
+            <button id="theme-toggle" class="btn-toggle">Modo Oscuro</button>
+        </nav>
+    </header>
+
+    <!-- Botón Flotante para lanzar Confeti -->
+    <button id="btn-confetti" class="btn-confetti-floating" title="¡Lanzar Confeti de Celebración!">🎉
+        ¡Celebrar!</button>
+
+    <!-- Encabezado Principal con Imagen -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1>Calentamiento Global: El Momento de Actuar es Ahora</h1>
+            <p>Descubre las causas, el impacto en nuestro planeta y cómo podemos frenar esta crisis climática juntos.
+            </p>
+        </div>
+        <div class="hero-image">
+            <!-- Imagen con animación de salto continuo -->
+            <img src="img/cucei.png" alt="Imagen principal">
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- Sección Informativa: Causas -->
+        <section id="causas" class="info-section">
+            <h2 class="section-title">Principales Causas</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <div class="card-img-container">
+                        <!-- Imagen que salta al pasar el mouse -->
+                        <img src="img/cucei.png" alt="Causa 1">
+                    </div>
+                    <div class="card-body">
+                        <h3>Gases de Efecto Invernadero</h3>
+                        <p>La quema de combustibles fósiles como el carbón, el petróleo y el gas libera dióxido de
+                            carbono, atrapando el calor en la atmósfera.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img-container">
+                        <!-- Imagen que salta al pasar el mouse -->
+                        <img src="img/cucei.png" alt="Causa 2">
+                    </div>
+                    <div class="card-body">
+                        <h3>Deforestación</h3>
+                        <p>La destrucción de bosques y selvas limita la capacidad natural del planeta para absorber el
+                            CO2 de la atmósfera.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Informativa: Consecuencias con Acordeón Interactivo -->
+        <section id="consecuencias" class="info-section-bg">
+            <h2 class="section-title">Consecuencias en el Planeta</h2>
+            <p class="subtitle">Haz clic en cada punto para desplegar la información:</p>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">1. Derretimiento de los Glaciares</button>
+                    <div class="accordion-content">
+                        <p>Las masas de hielo se desvanecen a un ritmo récord, elevando el nivel del mar y amenazando a
+                            las ciudades costeras de todo el mundo.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">2. Fenómenos Meteorológicos Extremos</button>
+                    <div class="accordion-content">
+                        <p>Huracanes más intensos, sequías prolongadas e inundaciones repentinas se vuelven más comunes
+                            debido al aumento de temperaturas globales.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Galería utilizando la misma imagen -->
+        <section id="galeria" class="info-section">
+            <h2 class="section-title">Galería de Impacto</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <!-- Imagen que salta al pasar el mouse -->
+                    <img src="img/cucei.png" alt="Impacto 1">
+                </div>
+                <div class="gallery-item">
+                    <!-- Imagen que salta al pasar el mouse -->
+                    <img src="img/cucei.png" alt="Impacto 2">
+                </div>
+                <div class="gallery-item">
+                    <!-- Imagen que salta al pasar el mouse -->
+                    <img src="img/cucei.png" alt="Impacto 3">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Conciencia Global. Desarrollado con fines educativos.</p>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript propio -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
